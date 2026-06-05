@@ -1,0 +1,20 @@
+# requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Web framework / dashboard
+streamlit>=1.35.0
+
+# HTTP client – used by api_client.py and notifier.py
+requests>=2.31.0
+
+# Data processing and scoring
+pandas>=2.2.0
+
+# Environment variable loader (.env file support)
+python-dotenv>=1.0.0
+
+# ── Transitive dependencies pinned for reproducibility ───────────────────────
+# (Let pip resolve minor versions; only pin the packages we directly import)
+numpy>=1.26.0        # pulled in by pandas; explicit for clarity
