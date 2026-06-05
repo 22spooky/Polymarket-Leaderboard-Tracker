@@ -27,7 +27,7 @@ logger = logging.getLogger(__name__)
 # ---------------------------------------------------------------------------
 # The Data API (analytics / leaderboard / positions) lives on a separate host
 # from the CLOB (order-book) API.
-DATA_API_BASE  = "https://data-api.polymarket.com"
+DATA_API_BASE  = "https://data-api.polymarket.com/v1"
 GAMMA_API_BASE = "https://gamma-api.polymarket.com"   # market metadata
 
 # ---------------------------------------------------------------------------
